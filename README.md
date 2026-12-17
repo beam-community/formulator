@@ -1,6 +1,9 @@
 # Formulator
 
-**Formulator is part of the [thoughtbot Elixir family][elixir-phoenix] of projects.**
+> [!WARNING]
+> **Formulator is no longer maintained.** The repository is archived and will not receive fixes or new releases.
+> Version 0.4.0 remains available on [Hex](https://hex.pm/packages/formulator) and keeps working as published. It supports `phoenix_html` 2.x and 3.x only, not 4.x (Phoenix 1.7 and later).
+> If you need changes, fork the repository.
 
 This README follows master, which may not be the currently published version.
 Here are the [docs for the latest published version of Formulator](https://hexdocs.pm/formulator)
