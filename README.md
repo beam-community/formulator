@@ -104,8 +104,8 @@ Please be sure to follow [Semver] when creating a new release
 See the [CONTRIBUTING] document.
 Thank you, [contributors]!
 
-  [CONTRIBUTING]: https://github.com/thoughtbot/formulator/blob/master/CONTRIBUTING.md
-  [contributors]: https://github.com/thoughtbot/formulator/graphs/contributors
+  [CONTRIBUTING]: https://github.com/beam-community/.github/blob/main/CONTRIBUTING.md
+  [contributors]: https://github.com/beam-community/formulator/graphs/contributors
 
 ## License
 
